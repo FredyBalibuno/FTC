@@ -1,6 +1,6 @@
 import type { DonationSubmission, PartnerDonationCenter } from "./types";
 
-/** Partner centers that work with DropIQ — searchable by name, city, tags, and intake notes */
+/** Partner centers that work with GoodDrop — searchable by name, city, tags, and intake notes */
 export const PARTNER_DONATION_CENTERS: PartnerDonationCenter[] = [
   {
     id: "main",

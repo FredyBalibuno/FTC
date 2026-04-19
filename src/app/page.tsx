@@ -16,7 +16,7 @@ export default function HomePage() {
             Prototype · Circular economy ops
           </p>
           <h1 className="max-w-3xl text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-            DropIQ helps donation centers receive better goods, predict volume, and guide donors in
+            GoodDrop helps donation centers receive better goods, predict volume, and guide donors in
             real time.
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed text-muted-foreground text-pretty">

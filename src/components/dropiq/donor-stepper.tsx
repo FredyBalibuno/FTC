@@ -6,7 +6,7 @@ import { cn } from "@/lib/utils";
 import { Check } from "lucide-react";
 
 const steps = [
-  { href: "/donate/plan", label: "Your list" },
+  { href: "/donate/plan", label: "Donation profile" },
   { href: "/donate/confirm", label: "Confirm" },
 ] as const;
 
@@ -69,7 +69,8 @@ export function DonorStepper() {
         })}
       </ol>
       <p className="mt-3 max-w-2xl text-sm text-muted-foreground">
-        Quality checks happen per line while you build your list — no separate “homework” screen.
+        Build your donation profile: categories first with clear symbols, then a few screening questions
+        so the dock knows what to expect.
       </p>
     </div>
   );

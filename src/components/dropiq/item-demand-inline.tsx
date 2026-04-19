@@ -76,7 +76,7 @@ export function ItemDemandInline({
           <p className="flex items-start gap-1.5 text-muted-foreground">
             <CalendarDays className="mt-0.5 size-3.5 shrink-0" aria-hidden />
             <span>
-              <span className="font-medium text-foreground">Or</span> schedule your DropIQ drop-off
+              <span className="font-medium text-foreground">Or</span> schedule your GoodDrop drop-off
               for next week when our{" "}
               <span className="font-medium text-foreground">
                 {categoryLabel || "this category"}

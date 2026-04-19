@@ -61,7 +61,7 @@ export function PartnerDonationCenterField({
           </Label>
           <p className="mt-0.5 text-xs text-muted-foreground">
             Search for what you need — matching{" "}
-            <span className="font-medium text-foreground">DropIQ partner</span> sites appear below.
+            <span className="font-medium text-foreground">GoodDrop partner</span> sites appear below.
             Or open the list to browse every partner dock.
           </p>
         </div>

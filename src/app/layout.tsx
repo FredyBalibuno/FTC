@@ -16,7 +16,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "DropIQ — Smarter donations, calmer operations",
+  title: "GoodDrop — Smarter donations, calmer operations",
   description:
     "Help reuse centers receive resale-ready goods, forecast incoming volume, and guide donors toward what is needed most.",
 };
